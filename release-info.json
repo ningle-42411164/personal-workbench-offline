@@ -1,10 +1,10 @@
 {
   "product": "offline",
-  "version": "1.2.0",
-  "tag": "offline-v1.2.0",
+  "version": "1.2.1",
+  "tag": "offline-v1.2.1",
   "label": "脱机版",
   "base": "/personal-workbench-offline/",
-  "releaseTitle": "脱机版 v1.2.0｜项目新增统一、已删除与分类重开",
-  "commit": "a5489421b3f446d4eb0394db095af6a1f4360677",
+  "releaseTitle": "脱机版 v1.2.1｜已删除标题与重要日编辑",
+  "commit": "ad5ee6c612d2f0ab6a517272e5ba401111ed9122",
   "build": "npm ci; npm run build:offline"
 }
