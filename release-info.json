@@ -1,10 +1,10 @@
 {
   "product": "offline",
-  "version": "1.2.3",
-  "tag": "offline-v1.2.3",
+  "version": "1.2.4",
+  "tag": "offline-v1.2.4",
   "label": "脱机版",
   "base": "/personal-workbench-offline/",
-  "releaseTitle": "脱机版 v1.2.3｜修复重要日触屏横滑",
-  "commit": "def4d910a669dd384aa24c03918d88ef12c54c25",
+  "releaseTitle": "脱机版 v1.2.4｜重要日卡片轮转",
+  "commit": "f98bc174405c7f8f58000544410d44a4c2d8dac9",
   "build": "npm ci; npm run build:offline"
 }
